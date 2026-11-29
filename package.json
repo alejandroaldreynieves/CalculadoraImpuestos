@@ -1,0 +1,15 @@
+{
+  "name": "calculadoraimpuestos",
+  "version": "1.0.0",
+  "description": "Proyecto sencillo en JavaScript para calcular el subtotal de una compra, el importe del IVA y el precio final.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jsdoc": "^4.0.5"
+  }
+}

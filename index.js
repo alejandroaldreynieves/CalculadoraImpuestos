@@ -1,0 +1,41 @@
+/**
+ * Calcula el precio sin impuestos de un producto.
+ * @param {number} precio - Precio del producto.
+ * @param {number} cantidad - Cantidad de productos.
+ * @returns {number} Subtotal.
+ */
+function calcularSubtotal(precio, cantidad) {
+    return precio * cantidad;
+}
+
+/**
+ * Calcula el importe del impuesto.
+ * @param {number} subtotal - Precio total sin impuestos.
+ * @param {number} porcentaje - Porcentaje de impuesto.
+ * @returns {number} Importe del impuesto.
+ */
+function calcularImpuesto(subtotal, porcentaje) {
+    return subtotal * (porcentaje / 100);
+}
+
+/**
+ * Calcula el precio final con impuestos.
+ * @param {number} subtotal - Subtotal sin impuestos.
+ * @param {number} impuesto - Importe del impuesto.
+ * @returns {number} Precio final.
+ */
+function calcularTotal(subtotal, impuesto) {
+    return subtotal + impuesto;
+}
+
+const precio = 20;
+const cantidad = 3;
+const porcentajeIVA = 21;
+
+const subtotal = calcularSubtotal(precio, cantidad);
+const impuesto = calcularImpuesto(subtotal, porcentajeIVA);
+const total = calcularTotal(subtotal, impuesto);
+
+console.log("Subtotal:", subtotal.toFixed(2), "€");
+console.log("IVA:", impuesto.toFixed(2), "€");
+console.log("Total:", total.toFixed(2), "€");
