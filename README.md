@@ -1,6 +1,6 @@
 # Calculadora de impuestos
 
-Proyecto sencillo en JavaScript para calcular el subtotal de una compra,
+Proyecto de JavaScript para calcular impuestos y descuentos,
 el importe del IVA y el precio final.
 
 ## Requisitos
