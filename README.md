@@ -1,9 +1,7 @@
 # Calculadora de impuestos
 
-Proyecto de JavaScript para calcular impuestos y descuentos,
-el importe del IVA y el precio final.
-
-## Requisitos
+Proyecto de JavaScript para calcular impuestos, descuentos y compras,
+Requisitos
 
 - Node.js
 - Git
