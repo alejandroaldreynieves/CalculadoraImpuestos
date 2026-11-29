@@ -39,3 +39,12 @@ const total = calcularTotal(subtotal, impuesto);
 console.log("Subtotal:", subtotal.toFixed(2), "€");
 console.log("IVA:", impuesto.toFixed(2), "€");
 console.log("Total:", total.toFixed(2), "€");
+/**
+ * Calcula el ahorro aplicado a un precio.
+ * @param {number} precio - Precio original.
+ * @param {number} descuento - Porcentaje de descuento.
+ * @returns {number} Precio descontado.
+ */
+function calcularDescuento(precio, descuento) {
+    return precio - (precio * descuento / 100);
+}
