@@ -49,5 +49,8 @@ console.log("Total con descuento:", precioConDescuento.toFixed(2), "€");
  * @returns {number} Precio descontado.
  */
 function calcularDescuento(precio, descuento) {
+    if (descuento < 0 || descuento > 100) {
+        throw new Error("El descuento debe estar entre 0 y 100");
+    }
     return precio - (precio * descuento / 100);
 }
