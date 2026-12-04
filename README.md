@@ -1,8 +1,7 @@
 # Calculadora de impuestos
 
-Proyecto JavaScript para gestionar precios, impuestos y compras,
-
-## Requisitos
+Proyecto de JavaScript para calcular impuestos, descuentos y compras,
+Requisitos
 
 - Node.js
 - Git
@@ -13,3 +12,10 @@ Clonar el repositorio:
 
 ```bash
 git clone URL_DEL_REPOSITORIO
+## Ejemplo
+
+Si compramos 3 productos de 20 € cada uno y aplicamos un IVA del 21%:
+
+- Subtotal: 60 €
+- IVA: 12,60 €
+- Total: 72,60 €
